@@ -2,6 +2,71 @@
   "schema_version": 2,
   "history": [
     {
+      "key": "kaelbling:2611.16213",
+      "guru_id": "kaelbling",
+      "first_selected_at": "2026-11-16T02:44:29.189122+00:00",
+      "paper": {
+        "id": "2611.16213",
+        "title": "Visibility-Aware Task and Motion Planning with Task-Centric Perception",
+        "authors": [
+          "Sahit Chintalapudi",
+          "Xiaoyan Wang",
+          "Aryan Zoroufi",
+          "Aditya Agarwal",
+          "Nancy Kanwisher",
+          "Tomás Lozano-Pérez",
+          "Leslie Pack Kaelbling"
+        ],
+        "date": "2026-11-12",
+        "updated": "2026-11-12",
+        "date_type": "arxiv_first_submission",
+        "link": "https://arxiv.org/abs/2611.16213",
+        "source": "arXiv",
+        "abstract": "Long-horizon manipulation under uncertainty remains a challenging problem in robotics. We present \\ourmethod{}, an algorithm for Visibility-Aware Task and Motion Planning. \\ourmethod{} extends existing deterministic task and motion planning solvers to partially observable object rearrangement tasks, while still being able to take advantage of the efficiency and compositional generalization over long horizons of the base solver. This extension interleaves sensing actions into a plan skeleton that assumed full observability, and uses a novel persistent object-based memory to fuse observations into object mesh hypotheses and an observed occupancy map. We evaluate \\ourmethod{} on real-world tabletop rearrangement tasks which feature heavy occlusion and partial visibility and demonstrate that it outperforms baselines that do not perform active perception or have persistent memory.",
+        "categories": [
+          "cs.RO"
+        ],
+        "topic": "Information Space",
+        "guru": "Leslie P. Kaelbling",
+        "group": "MIT · LIS",
+        "guru_type": "applied",
+        "guru_id": "kaelbling",
+        "robotics_relevance": {
+          "level": "candidate",
+          "method": "keyword_rules_v1",
+          "evidence": [
+            "Long-horizon manipulation under uncertainty remains a challenging problem in robotics."
+          ],
+          "matched_terms": [
+            "robotics"
+          ]
+        },
+        "topic_evidence": [
+          "partially observable"
+        ],
+        "attribution": "guru_author",
+        "summary": "Long-horizon manipulation under uncertainty remains a challenging problem in robotics. We present \\ourmethod{}, an algorithm for Visibility-Aware Task and Motion Planning.",
+        "summary_method": "extractive_abstract",
+        "why_it_matters": "We present \\ourmethod{}, an algorithm for Visibility-Aware Task and Motion Planning.",
+        "reading_note": {
+          "application": "We present \\ourmethod{}, an algorithm for Visibility-Aware Task and Motion Planning.",
+          "validation_scope": "We evaluate \\ourmethod{} on real-world tabletop rearrangement tasks which feature heavy occlusion and partial visibility and demonstrate that it outperforms baselines that do not perform active perception or have persistent memory.",
+          "evidence": [
+            "We present \\ourmethod{}, an algorithm for Visibility-Aware Task and Motion Planning.",
+            "We evaluate \\ourmethod{} on real-world tabletop rearrangement tasks which feature heavy occlusion and partial visibility and demonstrate that it outperforms baselines that do not perform active perception or have persistent memory."
+          ],
+          "method": "extractive_abstract",
+          "source_url": "https://arxiv.org/abs/2611.16213"
+        },
+        "review_status": "needs_review",
+        "verified_at": "2026-11-16T02:44:22.745503+00:00",
+        "freshness": "latest_matching_in_scanned_arxiv_results"
+      },
+      "publication_url": "https://lis.csail.mit.edu/research/",
+      "archived_at": null,
+      "last_selected_at": "2026-11-16T02:44:29.189122+00:00"
+    },
+    {
       "key": "yue:2406.14699",
       "guru_id": "yue",
       "paper": {
@@ -65,12 +130,12 @@
           "source_url": "https://arxiv.org/abs/2406.14699"
         },
         "review_status": "needs_review",
-        "verified_at": "2026-11-09T02:39:46.150666+00:00",
+        "verified_at": "2026-11-16T02:44:03.663752+00:00",
         "freshness": "latest_matching_in_scanned_arxiv_results"
       },
       "publication_url": "https://www.yisongyue.com/research",
       "first_selected_at": "2026-09-28T12:05:46.123305+00:00",
-      "last_selected_at": "2026-11-09T02:40:11.717763+00:00",
+      "last_selected_at": "2026-11-16T02:44:29.189122+00:00",
       "archived_at": null
     },
     {
@@ -128,12 +193,12 @@
           "source_url": "https://arxiv.org/abs/2403.10283"
         },
         "review_status": "needs_review",
-        "verified_at": "2026-11-09T02:40:11.696468+00:00",
+        "verified_at": "2026-11-16T02:44:29.160732+00:00",
         "freshness": "latest_matching_in_scanned_arxiv_results"
       },
       "publication_url": "https://www.uni-koblenz.de/de/informatik/icv/neubert",
       "first_selected_at": "2026-09-28T12:05:46.123305+00:00",
-      "last_selected_at": "2026-11-09T02:40:11.717763+00:00",
+      "last_selected_at": "2026-11-16T02:44:29.189122+00:00",
       "archived_at": null
     },
     {
@@ -195,12 +260,12 @@
           "source_url": "https://arxiv.org/abs/2512.01924"
         },
         "review_status": "needs_review",
-        "verified_at": "2026-11-09T02:39:56.466338+00:00",
+        "verified_at": "2026-11-16T02:44:13.135222+00:00",
         "freshness": "latest_matching_in_scanned_arxiv_results"
       },
       "publication_url": "https://murata-lab.jp/publications/?lang=en",
       "first_selected_at": "2026-09-28T12:05:46.123305+00:00",
-      "last_selected_at": "2026-11-09T02:40:11.717763+00:00",
+      "last_selected_at": "2026-11-16T02:44:29.189122+00:00",
       "archived_at": null
     },
     {
@@ -258,12 +323,12 @@
           "source_url": "https://arxiv.org/abs/2504.18339"
         },
         "review_status": "needs_review",
-        "verified_at": "2026-11-09T02:39:59.105539+00:00",
+        "verified_at": "2026-11-16T02:44:16.383821+00:00",
         "freshness": "latest_matching_in_scanned_arxiv_results"
       },
       "publication_url": "https://www.lavalle.pl/ispace.html",
       "first_selected_at": "2026-09-28T12:05:46.123305+00:00",
-      "last_selected_at": "2026-11-09T02:40:11.717763+00:00",
+      "last_selected_at": "2026-11-16T02:44:29.189122+00:00",
       "archived_at": null
     },
     {
@@ -327,12 +392,12 @@
           "source_url": "https://arxiv.org/abs/2510.27428"
         },
         "review_status": "needs_review",
-        "verified_at": "2026-11-09T02:39:39.881102+00:00",
+        "verified_at": "2026-11-16T02:43:57.217396+00:00",
         "freshness": "latest_matching_in_scanned_arxiv_results"
       },
       "publication_url": "https://las.inf.ethz.ch/publications",
       "first_selected_at": "2026-09-28T12:05:46.123305+00:00",
-      "last_selected_at": "2026-11-09T02:40:11.717763+00:00",
+      "last_selected_at": "2026-11-16T02:44:29.189122+00:00",
       "archived_at": null
     },
     {
@@ -401,7 +466,7 @@
       "publication_url": "https://lis.csail.mit.edu/research/",
       "first_selected_at": "2026-09-28T12:05:46.123305+00:00",
       "last_selected_at": "2026-11-09T02:40:11.717763+00:00",
-      "archived_at": null
+      "archived_at": "2026-11-16T02:44:29.189122+00:00"
     },
     {
       "key": "friston:2606.22813",
@@ -461,16 +526,16 @@
           "source_url": "https://arxiv.org/abs/2606.22813"
         },
         "review_status": "needs_review",
-        "verified_at": "2026-11-09T02:39:52.507869+00:00",
+        "verified_at": "2026-11-16T02:44:09.915726+00:00",
         "freshness": "latest_matching_in_scanned_arxiv_results"
       },
       "publication_url": "https://www.fil.ion.ucl.ac.uk/~karl/",
       "first_selected_at": "2026-09-28T12:05:46.123305+00:00",
-      "last_selected_at": "2026-11-09T02:40:11.717763+00:00",
+      "last_selected_at": "2026-11-16T02:44:29.189122+00:00",
       "archived_at": null
     }
   ],
-  "generated_at": "2026-11-09T02:40:11.717763+00:00",
+  "generated_at": "2026-11-16T02:44:29.189122+00:00",
   "mode": "live",
   "latest_scope": "검색한 arXiv 저자 논문 범위 내 최신 적합 후보. 전체 출판물의 최신성을 보장하지 않습니다.",
   "slots": [
@@ -544,10 +609,10 @@
           "source_url": "https://arxiv.org/abs/2510.27428"
         },
         "review_status": "needs_review",
-        "verified_at": "2026-11-09T02:39:39.881102+00:00",
+        "verified_at": "2026-11-16T02:43:57.217396+00:00",
         "freshness": "latest_matching_in_scanned_arxiv_results"
       },
-      "checked_at": "2026-11-09T02:39:39.881102+00:00",
+      "checked_at": "2026-11-16T02:43:57.217396+00:00",
       "coverage": {
         "source": "arXiv author search",
         "scanned": 300,
@@ -633,10 +698,10 @@
           "source_url": "https://arxiv.org/abs/2406.14699"
         },
         "review_status": "needs_review",
-        "verified_at": "2026-11-09T02:39:46.150666+00:00",
+        "verified_at": "2026-11-16T02:44:03.663752+00:00",
         "freshness": "latest_matching_in_scanned_arxiv_results"
       },
-      "checked_at": "2026-11-09T02:39:46.150666+00:00",
+      "checked_at": "2026-11-16T02:44:03.663752+00:00",
       "coverage": {
         "source": "arXiv author search",
         "scanned": 190,
@@ -716,10 +781,10 @@
           "source_url": "https://arxiv.org/abs/2606.22813"
         },
         "review_status": "needs_review",
-        "verified_at": "2026-11-09T02:39:52.507869+00:00",
+        "verified_at": "2026-11-16T02:44:09.915726+00:00",
         "freshness": "latest_matching_in_scanned_arxiv_results"
       },
-      "checked_at": "2026-11-09T02:39:52.507869+00:00",
+      "checked_at": "2026-11-16T02:44:09.915726+00:00",
       "coverage": {
         "source": "arXiv author search",
         "scanned": 117,
@@ -799,10 +864,10 @@
           "source_url": "https://arxiv.org/abs/2512.01924"
         },
         "review_status": "needs_review",
-        "verified_at": "2026-11-09T02:39:56.466338+00:00",
+        "verified_at": "2026-11-16T02:44:13.135222+00:00",
         "freshness": "latest_matching_in_scanned_arxiv_results"
       },
-      "checked_at": "2026-11-09T02:39:56.466338+00:00",
+      "checked_at": "2026-11-16T02:44:13.135222+00:00",
       "coverage": {
         "source": "arXiv author search",
         "scanned": 9,
@@ -879,10 +944,10 @@
           "source_url": "https://arxiv.org/abs/2504.18339"
         },
         "review_status": "needs_review",
-        "verified_at": "2026-11-09T02:39:59.105539+00:00",
+        "verified_at": "2026-11-16T02:44:16.383821+00:00",
         "freshness": "latest_matching_in_scanned_arxiv_results"
       },
-      "checked_at": "2026-11-09T02:39:59.105539+00:00",
+      "checked_at": "2026-11-16T02:44:16.383821+00:00",
       "coverage": {
         "source": "arXiv author search",
         "scanned": 45,
@@ -908,25 +973,25 @@
       "members": [],
       "status": "selected",
       "paper": {
-        "id": "2505.02216",
-        "title": "LLM-Guided Probabilistic Program Induction for POMDP Model Estimation",
+        "id": "2611.16213",
+        "title": "Visibility-Aware Task and Motion Planning with Task-Centric Perception",
         "authors": [
-          "Aidan Curtis",
-          "Hao Tang",
-          "Thiago Veloso",
-          "Kevin Ellis",
-          "Joshua Tenenbaum",
+          "Sahit Chintalapudi",
+          "Xiaoyan Wang",
+          "Aryan Zoroufi",
+          "Aditya Agarwal",
+          "Nancy Kanwisher",
           "Tomás Lozano-Pérez",
           "Leslie Pack Kaelbling"
         ],
-        "date": "2025-05-04",
-        "updated": "2025-05-12",
+        "date": "2026-11-12",
+        "updated": "2026-11-12",
         "date_type": "arxiv_first_submission",
-        "link": "https://arxiv.org/abs/2505.02216",
+        "link": "https://arxiv.org/abs/2611.16213",
         "source": "arXiv",
-        "abstract": "Partially Observable Markov Decision Processes (POMDPs) model decision making under uncertainty. While there are many approaches to approximately solving POMDPs, we aim to address the problem of learning such models. In particular, we are interested in a subclass of POMDPs wherein the components of the model, including the observation function, reward function, transition function, and initial state distribution function, can be modeled as low-complexity probabilistic graphical models in the form of a short probabilistic program. Our strategy to learn these programs uses an LLM as a prior, generating candidate probabilistic programs that are then tested against the empirical distribution and adjusted through feedback. We experiment on a number of classical toy POMDP problems, simulated MiniGrid domains, and two real mobile-base robotics search domains involving partial observability. Our results show that using an LLM to guide in the construction of a low-complexity POMDP model can be more effective than tabular POMDP learning, behavior cloning, or direct LLM planning.",
+        "abstract": "Long-horizon manipulation under uncertainty remains a challenging problem in robotics. We present \\ourmethod{}, an algorithm for Visibility-Aware Task and Motion Planning. \\ourmethod{} extends existing deterministic task and motion planning solvers to partially observable object rearrangement tasks, while still being able to take advantage of the efficiency and compositional generalization over long horizons of the base solver. This extension interleaves sensing actions into a plan skeleton that assumed full observability, and uses a novel persistent object-based memory to fuse observations into object mesh hypotheses and an observed occupancy map. We evaluate \\ourmethod{} on real-world tabletop rearrangement tasks which feature heavy occlusion and partial visibility and demonstrate that it outperforms baselines that do not perform active perception or have persistent memory.",
         "categories": [
-          "cs.AI"
+          "cs.RO"
         ],
         "topic": "Information Space",
         "guru": "Leslie P. Kaelbling",
@@ -937,41 +1002,38 @@
           "level": "candidate",
           "method": "keyword_rules_v1",
           "evidence": [
-            "We experiment on a number of classical toy POMDP problems, simulated MiniGrid domains, and two real mobile-base robotics search domains involving partial observability."
+            "Long-horizon manipulation under uncertainty remains a challenging problem in robotics."
           ],
           "matched_terms": [
             "robotics"
           ]
         },
         "topic_evidence": [
-          "partially observable",
-          "pomdp"
+          "partially observable"
         ],
         "attribution": "guru_author",
-        "summary": "LLM이 생성한 확률 프로그램을 관측 데이터로 검증·수정해 POMDP 모델을 학습합니다. 장난감 문제, MiniGrid, 실제 이동 로봇 탐색 두 영역에서 평가합니다.",
-        "summary_method": "assistant_abstract_summary",
-        "why_it_matters": "부분 관측 로봇 탐색에서 POMDP를 쓰고 싶지만 관측·전이·보상 모델을 직접 정하기 어렵다면 활용할 수 있습니다. LLM이 짧은 확률 프로그램 형태로 모델 후보를 만들고, 실제 관측의 경험 분포와 대조해 피드백으로 수정하는 절차입니다. 로봇 행동을 LLM에 바로 맡기기보다 계획에 필요한 모델을 얻는 방식입니다.",
+        "summary": "Long-horizon manipulation under uncertainty remains a challenging problem in robotics. We present \\ourmethod{}, an algorithm for Visibility-Aware Task and Motion Planning.",
+        "summary_method": "extractive_abstract",
+        "why_it_matters": "We present \\ourmethod{}, an algorithm for Visibility-Aware Task and Motion Planning.",
         "reading_note": {
-          "application": "부분 관측 로봇 탐색에서 POMDP를 쓰고 싶지만 관측·전이·보상 모델을 직접 정하기 어렵다면 활용할 수 있습니다. LLM이 짧은 확률 프로그램 형태로 모델 후보를 만들고, 실제 관측의 경험 분포와 대조해 피드백으로 수정하는 절차입니다. 로봇 행동을 LLM에 바로 맡기기보다 계획에 필요한 모델을 얻는 방식입니다.",
-          "validation_scope": "고전 POMDP 문제, MiniGrid, 실제 이동 로봇 탐색 2개 영역에서 평가했습니다. 단순한 확률 프로그램으로 표현할 수 있는 모델 하위 집합이 대상이므로, 복잡한 센서 관측·접촉 동역학으로의 확장은 별도 검증이 필요합니다.",
+          "application": "We present \\ourmethod{}, an algorithm for Visibility-Aware Task and Motion Planning.",
+          "validation_scope": "We evaluate \\ourmethod{} on real-world tabletop rearrangement tasks which feature heavy occlusion and partial visibility and demonstrate that it outperforms baselines that do not perform active perception or have persistent memory.",
           "evidence": [
-            "In particular, we are interested in a subclass of POMDPs wherein the components of the model, including the observation function, reward function, transition function, and initial state distribution function, can be modeled as low-complexity probabilistic graphical models in the form of a short probabilistic program.",
-            "Our strategy to learn these programs uses an LLM as a prior, generating candidate probabilistic programs that are then tested against the empirical distribution and adjusted through feedback.",
-            "We experiment on a number of classical toy POMDP problems, simulated MiniGrid domains, and two real mobile-base robotics search domains involving partial observability.",
-            "Our results show that using an LLM to guide in the construction of a low-complexity POMDP model can be more effective than tabular POMDP learning, behavior cloning, or direct LLM planning."
+            "We present \\ourmethod{}, an algorithm for Visibility-Aware Task and Motion Planning.",
+            "We evaluate \\ourmethod{} on real-world tabletop rearrangement tasks which feature heavy occlusion and partial visibility and demonstrate that it outperforms baselines that do not perform active perception or have persistent memory."
           ],
-          "method": "assistant_abstract_analysis",
-          "source_url": "https://arxiv.org/abs/2505.02216"
+          "method": "extractive_abstract",
+          "source_url": "https://arxiv.org/abs/2611.16213"
         },
         "review_status": "needs_review",
-        "verified_at": "2026-11-09T02:40:05.300900+00:00",
+        "verified_at": "2026-11-16T02:44:22.745503+00:00",
         "freshness": "latest_matching_in_scanned_arxiv_results"
       },
-      "checked_at": "2026-11-09T02:40:05.300900+00:00",
+      "checked_at": "2026-11-16T02:44:22.745503+00:00",
       "coverage": {
         "source": "arXiv author search",
-        "scanned": 130,
-        "total": 130,
+        "scanned": 133,
+        "total": 133,
         "truncated": false,
         "queries": [
           "https://export.arxiv.org/api/query?search_query=au%3A%22Leslie+Pack+Kaelbling%22+OR+au%3A%22Leslie+P.+Kaelbling%22+OR+au%3A%22Leslie+Kaelbling%22&start=0&max_results=100&sortBy=submittedDate&sortOrder=descending",
@@ -992,7 +1054,7 @@
       "members": [],
       "status": "no_match",
       "paper": null,
-      "checked_at": "2026-11-09T02:40:08.573065+00:00",
+      "checked_at": "2026-11-16T02:44:26.025220+00:00",
       "coverage": {
         "source": "arXiv author search",
         "scanned": 55,
@@ -1069,10 +1131,10 @@
           "source_url": "https://arxiv.org/abs/2403.10283"
         },
         "review_status": "needs_review",
-        "verified_at": "2026-11-09T02:40:11.696468+00:00",
+        "verified_at": "2026-11-16T02:44:29.160732+00:00",
         "freshness": "latest_matching_in_scanned_arxiv_results"
       },
-      "checked_at": "2026-11-09T02:40:11.696468+00:00",
+      "checked_at": "2026-11-16T02:44:29.160732+00:00",
       "coverage": {
         "source": "arXiv author search",
         "scanned": 18,
